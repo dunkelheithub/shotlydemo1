@@ -684,3 +684,36 @@ button {
     height: calc(100% - 300px);
   }
 }
+/* --- Ajuste Fino para Seção Compacta (Shotly) --- */
+section#promises {
+  padding: 40px 0 !important; /* Reduz o espaço gigante em cima e embaixo da seção */
+}
+
+.promise-grid {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 20px 40px !important; /* 20px de espaço vertical, 40px horizontal */
+  max-width: 1100px !important;
+  margin: 0 auto !important;
+  padding: 20px !important; /* Reduz o espaço interno do grid */
+}
+
+.promise-card {
+  flex: 0 1 320px !important; /* Impede que o card cresça demais */
+  min-height: auto !important; /* Remove a altura mínima forçada */
+  padding: 1.5rem !important; /* Deixa o card mais "justo" ao texto */
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+}
+
+.promise-icon {
+  margin-bottom: 1rem !important; /* Aproxima o ícone do título */
+}
+
+.prom-body-4 {
+  margin-top: 0.5rem !important;
+  line-height: 1.5 !important;
+}
