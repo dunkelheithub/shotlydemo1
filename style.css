@@ -684,3 +684,33 @@ button {
     height: calc(100% - 300px);
   }
 }
+/* --- Ajuste Final para os 5 Bullets da Shotly --- */
+.promise-grid {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 30px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 40px 20px !important;
+}
+
+.promise-card {
+  flex: 1 1 300px !important;
+  max-width: 380px !important;
+  min-height: 220px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  background: #fff; /* Garante que o fundo continue branco */
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+/* Garante que os ícones e textos fiquem centralizados */
+.promise-icon {
+  margin-bottom: 1.5rem !important;
+  display: flex !important;
+  justify-content: center !important;
+}
