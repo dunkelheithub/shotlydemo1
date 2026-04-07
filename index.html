@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shotly. | The easiest way to book a photographer in Buenos Aires</title>
+  
+  <!-- SEO Best Practices -->
+  <meta name="description" content="Fixed prices. Verified talent. Secure booking. Get professional photos delivered to your inbox in 48 hours without the back-and-forth." />
+  
+  <!-- Font Setup -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark">
+
+  <!-- Block 1: Header UI -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">Shotly.</div>
+      <div class="header-controls">
+        <div class="language-switcher">
+          <button data-lang="en" class="active">EN</button>
+          <span>|</span>
+          <button data-lang="es">ES</button>
+          <span>|</span>
+          <button data-lang="pt">PT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Block 1: Hero Section -->
+  <section class="hero">
+    <!-- Overlay -->
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="main-headline">The easiest way to book a photographer in Buenos Aires.</h1>
+      <p class="sub-headline">Fixed prices. Verified talent. Secure booking. Get professional photos without the back-and-forth.</p>
+      <button class="cta-button primary-cta" onclick="document.getElementById('photographers').scrollIntoView({behavior: 'smooth'})">Browse Photographers</button>
+    </div>
+  </section>
+
+  <!-- Block 1.5: The Elite Service Promise -->
+  <section class="elite-promise-section">
+    <div class="promise-container">
+      <div class="promise-grid">
+        <!-- Promise 1 -->
+        <div class="promise-card">
+          <div class="promise-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg>
+          </div>
+          <h3 class="prom-header-1">Curated Photo Icons</h3>
+          <p class="prom-body-1">We only partner with established Buenos Aires artists. Photographers with high-end Instagram reputations and a unique signature style you won’t find elsewhere.</p>
+        </div>
+        
+        <!-- Promise 2 -->
+        <div class="promise-card">
+          <div class="promise-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <h3 class="prom-header-2">Artistic Post-Processing</h3>
+          <p class="prom-body-2">Every image is meticulously edited to match the artist's specific vision. We prioritize high-end retouching over rushed, automated filters.</p>
+        </div>
+
+        <!-- Promise 3 -->
+        <div class="promise-card">
+          <div class="promise-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <h3 class="prom-header-3">Reliable Turnaround</h3>
+          <p class="prom-body-3">View each artist's specific delivery window—from express 72h edits to detailed 7-day masterpieces. Clear timelines, no surprises.</p>
+        </div>
+
+        <!-- Promise 4 -->
+        <div class="promise-card">
+          <div class="promise-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 class="prom-header-4">Escrow Protection</h3>
+          <p class="prom-body-4">Your payment is held securely and only released to the photographer after your final gallery is successfully delivered and verified by you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Block 2: Top Rated Photographers -->
+  <section class="photographers-section" id="photographers">
+    <!-- Top 40% Dark, Bottom 60% White is handled by CSS pseudo-elements -->
+    <div class="split-bg">
+      <div class="split-bg-dark"></div>
+      <div class="split-bg-light"></div>
+    </div>
+    
+    <div class="photographers-container">
+      <h2 class="section-title white-text">TOP-RATED PHOTOGRAPHERS IN BUENOS AIRES</h2>
+      
+      <div class="photographer-grid">
+        <!-- Card 1 -->
+        <div class="photographer-card">
+          <div class="card-image bg-img-1"></div>
+          <div class="card-content">
+            <h3 class="ph-name">Santi M. <span class="verified"></span></h3>
+            <p class="ph-style">Urban Street Style</p>
+            <div class="ph-rating">⭐ 4.8 <span>(85 reviews)</span></div>
+            <p class="ph-price">$110 USD</p>
+            <button class="cta-button secondary-cta">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="photographer-card">
+          <div class="card-image bg-img-2"></div>
+          <div class="card-content">
+            <h3 class="ph-name">Elena R. <span class="verified"></span></h3>
+            <p class="ph-style">Portrait & Fashion</p>
+            <div class="ph-rating">⭐ 4.9 <span>(112 reviews)</span></div>
+            <p class="ph-price">$145 USD</p>
+            <button class="cta-button secondary-cta">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 3 (Highlighted) -->
+        <div class="photographer-card highlighted">
+          <div class="card-image bg-img-3"></div>
+          <div class="card-content">
+            <h3 class="ph-name">Marcus V. <span class="verified"></span></h3>
+            <p class="ph-style">Cinematic & High-End Branding</p>
+            <div class="ph-rating">⭐ 5.0 <span>(210 reviews)</span></div>
+            <p class="ph-price">$250 USD</p>
+            <button class="cta-button secondary-cta">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="photographer-card">
+          <div class="card-image bg-img-4"></div>
+          <div class="card-content">
+            <h3 class="ph-name">Sofia L. <span class="verified"></span></h3>
+            <p class="ph-style">Lifestyle & Couples</p>
+            <div class="ph-rating">⭐ 4.9 <span>(94 reviews)</span></div>
+            <p class="ph-price">$130 USD</p>
+            <button class="cta-button secondary-cta">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="photographer-card">
+          <div class="card-image bg-img-5"></div>
+          <div class="card-content">
+            <h3 class="ph-name">Javier K. <span class="verified"></span></h3>
+            <p class="ph-style">Events & Corporate</p>
+            <div class="ph-rating">⭐ 4.7 <span>(68 reviews)</span></div>
+            <p class="ph-price">$120 USD</p>
+            <button class="cta-button secondary-cta">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="photographer-card">
+          <div class="card-image bg-img-6"></div>
+          <div class="card-content">
+            <h3 class="ph-name">Leo T. <span class="verified"></span></h3>
+            <p class="ph-style">Nightlife & Neon</p>
+            <div class="ph-rating">⭐ 4.9 <span>(145 reviews)</span></div>
+            <p class="ph-price">$160 USD</p>
+            <button class="cta-button secondary-cta">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="photographer-card">
+          <div class="card-image bg-img-7"></div>
+          <div class="card-content">
+            <h3 class="ph-name">Valentina S. <span class="verified"></span></h3>
+            <p class="ph-style">Artistic & Conceptual</p>
+            <div class="ph-rating">⭐ 4.8 <span>(89 reviews)</span></div>
+            <p class="ph-price">$180 USD</p>
+            <button class="cta-button secondary-cta">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="photographer-card">
+          <div class="card-image bg-img-8"></div>
+          <div class="card-content">
+            <h3 class="ph-name">Mateo G. <span class="verified"></span></h3>
+            <p class="ph-style">Architecture & Real Estate</p>
+            <div class="ph-rating">⭐ 5.0 <span>(204 reviews)</span></div>
+            <p class="ph-price">$190 USD</p>
+            <button class="cta-button secondary-cta">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Block 3: Global Customer Reviews -->
+  <section class="reviews-section">
+    <div class="reviews-container">
+      <h2 class="section-title dark-text">CLIENT REVIEWS</h2>
+      <div class="reviews-grid">
+        
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar avatar-1"></div>
+            <div class="review-identity">
+              <h4>Joana, São Paulo, 🇧🇷 <img src="https://flagcdn.com/br.svg" width="20" alt="Brazil" style="vertical-align: middle; border-radius: 2px;"></h4>
+            </div>
+          </div>
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"Eu estava com receio de contratar alguém pelo Instagram em outro país. Pela Shotly, vi o portfólio verificado do Santi e o pagamento foi super seguro. Fizemos o ensaio na Recoleta e as fotos ficaram surreais!"</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar avatar-2"></div>
+            <div class="review-identity">
+              <h4>Mark, New York, 🇺🇸 <img src="https://flagcdn.com/us.svg" width="20" alt="USA" style="vertical-align: middle; border-radius: 2px;"></h4>
+            </div>
+          </div>
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"I needed a professional headshot for a keynote. Marcus delivered the final files in under 36 hours. The quality rivaled my photographer in NYC, but at a fraction of the cost."</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar avatar-3"></div>
+            <div class="review-identity">
+              <h4>Isabella, Rome, 🇮🇹 <img src="https://flagcdn.com/it.svg" width="20" alt="Italy" style="vertical-align: middle; border-radius: 2px;"></h4>
+            </div>
+          </div>
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"Sofia ha un occhio incredibile per i momenti spontanei. Ci ha guidato tra i caffè di Palermo Soho come se fossimo vecchi amici. Un'esperienza magica!"</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar avatar-4"></div>
+            <div class="review-identity">
+              <h4>Lars, Berlin, 🇩🇪 <img src="https://flagcdn.com/de.svg" width="20" alt="Germany" style="vertical-align: middle; border-radius: 2px;"></h4>
+            </div>
+          </div>
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"With Shotly, I just picked a date, booked, and met Javier at the location. Precise punctuality and excellent architectural shots. No endless emailing."</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar avatar-5"></div>
+            <div class="review-identity">
+              <h4>Camila, Buenos Aires, 🇦🇷 <img src="https://flagcdn.com/ar.svg" width="20" alt="Argentina" style="vertical-align: middle; border-radius: 2px;"></h4>
+            </div>
+          </div>
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"¡Por fin una plataforma que pone orden al mercado local! Encontré a Elena en 5 minutos, agendé y pagué todo online. Muy recomendable."</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+
+        <!-- Review 6 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar avatar-6"></div>
+            <div class="review-identity">
+              <h4>Yuki, Tokyo, 🇯🇵 <img src="https://flagcdn.com/jp.svg" width="20" alt="Japan" style="vertical-align: middle; border-radius: 2px;"></h4>
+            </div>
+          </div>
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"Shotly was the highlight of my trip. The platform broke the language barrier. I could filter by style and book in seconds. The shoot was perfect. 10/10!"</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Block 4: Photographer Recruitment -->
+  <section class="recruitment-section">
+    <div class="recruitment-content">
+      <h2 class="recruit-headline">Turn your lens into a business. Join Buenos Aires' largest photography network.</h2>
+      <p class="recruit-subheadline">Secure payments, no-show protection, and global reach. Focus on your art, we handle the rest.</p>
+      <button class="cta-button primary-cta">Join as a Photographer</button>
+    </div>
+  </section>
+
+  <!-- Block 5: Sophisticated Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        
+        <div class="footer-col brand-col">
+          <h3 class="footer-logo">Shotly.</h3>
+          <p class="footer-tagline">The easiest way to book a professional photographer in Buenos Aires.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">CLIENTS</h4>
+          <ul class="footer-links">
+            <li><a href="#">Browse Photographers</a></li>
+            <li><a href="#">How it Works</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">PHOTOGRAPHERS</h4>
+          <ul class="footer-links">
+            <li><a href="#">Join the Network</a></li>
+            <li><a href="#">Resource Center</a></li>
+            <li><a href="#">Pro Dashboard</a></li>
+            <li><a href="#">Insurance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">SUPPORT</h4>
+          <ul class="footer-links">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">LI</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Shotly. All rights reserved. Made with love in Buenos Aires.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
